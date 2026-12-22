@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bulk enquiry v2</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8}
+a{color:#1E3B2C}
+.w{max-width:1180px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.f{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:700;color:#4A463D}
+.in{min-height:48px;border-radius:10px;border:1.5px solid #D9CDB0;background:#fff;padding:0 14px;font-size:14px;font-family:Montserrat,sans-serif;font-weight:500}
+.chip{background:#fff;border:1.5px solid #1E3B2C;border-radius:999px;padding:10px 18px;font-size:13px;font-weight:700;color:#1E3B2C}
+</style>
+</helmet>
+<div style="font-family: Montserrat, sans-serif; color: #282828; background: #FFFDF8; width: 100%;">
+<dc-import name="Header2" hint-size="100%,158px"></dc-import>
+
+<section style="background: #F4EEDF; padding: 56px 0;">
+<div class="w" style="display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center;">
+<span style="font-family: Caveat, cursive; font-size: 30px; font-weight: 700; color: #A8842F;">direct from source</span>
+<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); font-weight: 800; color: #1E3B2C;">Bulk and Wholesale Orders</h1>
+<p style="margin: 0; font-size: 14px; color: #4A463D; font-weight: 500; max-width: 560px; line-height: 1.6;">Sandalwood logs, powder, chips and A2 ghee, with a lab report for every batch.</p>
+<ul style="list-style: none; margin: 8px 0 0; padding: 0; display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;"><li class="chip">Temples</li><li class="chip">Ayurvedic Brands</li><li class="chip">Salons and Spas</li><li class="chip">Incense Makers</li><li class="chip">Corporate Gifting</li><li class="chip">Retailers</li></ul>
+</div>
+</section>
+
+<section style="padding: 48px 0 72px;">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start;">
+<form style="flex: 999 1 520px; background: #fff; border: 1px solid #EDE5D2; border-radius: 20px; padding: 30px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box;">
+<h2 style="margin: 0; font-size: 22px; font-weight: 800; color: #1E3B2C;">Send An Enquiry</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;">
+<label class="f">Your Name<input class="in"></label><label class="f">Business Name<input class="in"></label>
+<label class="f">Mobile Number<input class="in" inputmode="numeric"></label><label class="f">City<input class="in"></label>
+<label class="f">Product<select class="in"><option>Sandalwood powder</option><option>Sandalwood logs</option><option>Sandalwood chips</option><option>A2 ghee</option><option>Herbal powders</option></select></label>
+<label class="f">Quantity<input class="in" placeholder="e.g. 25 kg per month"></label>
+<label class="f" style="grid-column: 1 / -1;">Message<textarea class="in" rows="4" style="padding: 12px 14px; min-height: 104px; resize: vertical;"></textarea></label>
+</div>
+<button type="button" style="min-height: 54px; border-radius: 999px; border: 0; background: #1E3B2C; color: #F3E2A9; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 15px; cursor: pointer;">Send Enquiry</button>
+<span style="font-size: 12px; text-align: center; color: #5E5A50; font-weight: 600;">We reply within [N] working hours.</span>
+</form>
+<aside style="flex: 1 1 300px; max-width: 380px; display: flex; flex-direction: column; gap: 16px;">
+<div style="background: #1E3B2C; color: #F7F1E3; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; font-weight: 500;"><strong style="font-size: 18px; font-weight: 800; color: #F3E2A9;">Talk To Us</strong><span>WhatsApp / Call: +91 [NUMBER]</span><span>Email: [EMAIL]</span><span style="color: #C9D3C4;">[Unit address, City, State]</span><a href="Bulk2.dc.html" style="margin-top: 6px; min-height: 46px; border-radius: 999px; background: #F3E2A9; color: #1E3B2C; display: flex; align-items: center; justify-content: center; font-weight: 800; text-decoration: none;">Chat On WhatsApp</a></div>
+<div style="background: #DCE5D5; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; color: #1E3B2C;"><strong style="font-size: 15px; font-weight: 800;">Why buy in bulk from us</strong><span>✓ Lab report with every batch</span><span>✓ Consistent grade and supply</span><span>✓ GST invoice and pan India shipping</span></div>
+</aside>
+</div>
+</section>
+
+<dc-import name="Footer2" hint-size="100%,430px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

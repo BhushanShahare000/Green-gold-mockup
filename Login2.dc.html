@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Login v2</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8}
+a{color:#1E3B2C}
+.otp{width:50px;height:56px;border-radius:12px;border:1.5px solid #D9CDB0;background:#fff;text-align:center;font-size:20px;font-weight:800;font-family:Montserrat,sans-serif}
+</style>
+</helmet>
+<div style="font-family: Montserrat, sans-serif; color: #282828; background: #FFFDF8; width: 100%;">
+<dc-import name="Header2" hint-size="100%,158px"></dc-import>
+
+<section style="padding: 64px 24px 88px; background: #F4EEDF;">
+<div style="max-width: 460px; margin: 0 auto; background: #fff; border-radius: 22px; padding: 40px 36px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 10px 30px rgba(30,59,44,0.08); text-align: center;">
+<span style="font-family: Caveat, cursive; font-size: 28px; font-weight: 700; color: #A8842F; margin-bottom: -14px;">welcome back</span>
+<h1 style="margin: 0; font-size: 28px; font-weight: 800; color: #1E3B2C;">Login To Your Account</h1>
+<p style="margin: 0; font-size: 13px; color: #5E5A50; font-weight: 500;">Track orders, save addresses and reorder in one tap.</p>
+<form style="display: flex; flex-direction: column; gap: 16px; text-align: left;">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 700; color: #4A463D;">Mobile Number
+<div style="display: flex; border: 1.5px solid #D9CDB0; border-radius: 999px; overflow: hidden; min-height: 50px;"><span style="padding: 0 16px; display: flex; align-items: center; font-weight: 700; background: #F4EEDF; font-size: 14px;">+91</span><input inputmode="numeric" value="98XXX XXXXX" style="flex: 1; min-width: 0; border: 0; padding: 0 16px; font-family: Montserrat, sans-serif; font-size: 15px; font-weight: 600;"></div></label>
+<fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px;"><legend style="font-size: 12px; font-weight: 700; color: #4A463D; margin-bottom: 8px;">Enter OTP sent on WhatsApp</legend>
+<div style="display: flex; gap: 8px; justify-content: space-between;"><input class="otp" aria-label="Digit 1" value="4"><input class="otp" aria-label="Digit 2" value="8"><input class="otp" aria-label="Digit 3" value="2"><input class="otp" aria-label="Digit 4"><input class="otp" aria-label="Digit 5"><input class="otp" aria-label="Digit 6"></div>
+<span style="font-size: 12px; font-weight: 600; color: #5E5A50;">Resend OTP in 0:24</span></fieldset>
+<a href="Account2.dc.html" style="min-height: 52px; border-radius: 999px; background: #1E3B2C; color: #F3E2A9; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; text-decoration: none;">Verify and Login</a>
+</form>
+<span style="font-size: 11px; color: #5E5A50;">By continuing, you agree to our Terms and Privacy Policy.</span>
+</div>
+</section>
+
+<dc-import name="Footer2" hint-size="100%,430px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1250}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

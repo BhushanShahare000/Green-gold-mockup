@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shop and search</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F1E3}
+a{color:#1E3B2C}a:hover{color:#8A6D24}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.slot{background:#E9E0CB;color:#6B5E3E;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;text-align:center}
+.card{background:#FFFDF8;border:1px solid #EADFC4;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:#1A1A1A}
+.pn{margin:0;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:#1E3B2C}
+.meta{font-size:12px;color:#4A4A44;font-weight:600;letter-spacing:0.04em}
+</style>
+</helmet>
+<div style="font-family: Manrope, sans-serif; color: #1A1A1A; background: #F7F1E3; width: 100%;">
+<dc-import name="Header" hint-size="100%,116px"></dc-import>
+
+<section style="padding: 40px 0 24px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 20px;">
+<nav aria-label="Breadcrumb" style="font-size: 13px; color: #4A4A44;"><a href="Main.dc.html">Home</a> / Shop</nav>
+<form role="search" onSubmit="{{ noop }}" style="display: flex; gap: 10px; flex-wrap: wrap;">
+<label for="q" style="position: absolute; left: -9999px;">Search products</label>
+<div style="flex: 1 1 420px; display: flex; align-items: center; gap: 12px; background: #FFFDF8; border: 1.5px solid #1E3B2C; border-radius: 999px; padding: 0 20px; min-height: 56px;">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E3B2C" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+<input id="q" value="sandalwood" style="flex: 1; border: 0; background: transparent; font-size: 17px; font-family: Manrope, sans-serif; outline: none; min-width: 0;">
+</div>
+<button type="submit" style="min-height: 56px; padding: 0 28px; border-radius: 999px; border: 0; background: #1E3B2C; color: #FFFDF8; font-weight: 600; font-size: 15px; font-family: Manrope, sans-serif; cursor: pointer;">Search</button>
+</form>
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap;">
+<div><h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600; color: #1E3B2C;">Results for “sandalwood”</h1><p style="margin: 4px 0 0; font-size: 15px; color: #4A4A44;">6 products</p></div>
+<label style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600;">Sort by
+<select style="min-height: 44px; border-radius: 12px; border: 1px solid #CFC3A5; background: #FFFDF8; padding: 0 14px; font-family: Manrope, sans-serif; font-size: 14px;"><option>Bestselling</option><option>Price: low to high</option><option>Price: high to low</option><option>Newest</option></select></label>
+</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap;">
+<sc-for list="{{ cats }}" as="c" hint-placeholder-count="5">
+<button onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="{{ c.style }}">{{ c.label }}</button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="padding: 8px 0 88px;">
+<div class="wrap" style="display: flex; gap: 32px; flex-wrap: wrap; align-items: flex-start;">
+<aside aria-label="Filters" style="flex: 1 1 220px; max-width: 260px; background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 24px; box-sizing: border-box;">
+<fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;"><legend style="font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.2em; font-weight: 600; color: #8A6D24; margin-bottom: 10px;">PRICE</legend>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center;"><input type="checkbox"> Under ₹500</label>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center;"><input type="checkbox" checked> ₹500 to ₹1,000</label>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center;"><input type="checkbox"> Above ₹1,000</label></fieldset>
+<fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;"><legend style="font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.2em; font-weight: 600; color: #8A6D24; margin-bottom: 10px;">PACK SIZE</legend>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center;"><input type="checkbox"> 50 g</label>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center;"><input type="checkbox" checked> 100 g</label>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center;"><input type="checkbox"> 250 g and above</label></fieldset>
+<fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;"><legend style="font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.2em; font-weight: 600; color: #8A6D24; margin-bottom: 10px;">USE</legend>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center;"><input type="checkbox"> Skin care</label>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center;"><input type="checkbox"> Puja</label>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center;"><input type="checkbox"> Gifting</label></fieldset>
+<label style="display: flex; gap: 10px; font-size: 14px; align-items: center; font-weight: 600;"><input type="checkbox" checked> In stock only</label>
+</aside>
+
+<div style="flex: 999 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px;">
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1;">Product photo</div><div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px;"><span class="meta">SANDALWOOD · 100 g</span><h2 class="pn">Pure Sandalwood Powder</h2><strong style="font-size: 18px;">₹[PRICE]</strong></div></a>
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1;">Product photo</div><div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px;"><span class="meta">SANDALWOOD · 50 g</span><h2 class="pn">Pure Sandalwood Powder</h2><strong style="font-size: 18px;">₹[PRICE]</strong></div></a>
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1;">Product photo</div><div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px;"><span class="meta">SANDALWOOD · [WEIGHT]</span><h2 class="pn">Sandalwood Chips</h2><strong style="font-size: 18px;">₹[PRICE]</strong></div></a>
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1;">Product photo</div><div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px;"><span class="meta">SANDALWOOD · [WEIGHT]</span><h2 class="pn">Sandalwood Log</h2><strong style="font-size: 18px;">₹[PRICE]</strong></div></a>
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1;">Product photo</div><div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px;"><span class="meta">HERBAL · [WEIGHT]</span><h2 class="pn">Sandalwood Face Pack</h2><strong style="font-size: 18px;">₹[PRICE]</strong></div></a>
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1;">Product photo</div><div style="padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px;"><span class="meta">GIFTING · BOX</span><h2 class="pn">Sandalwood Gift Box</h2><strong style="font-size: 18px;">₹[PRICE]</strong></div></a>
+<div style="grid-column: 1 / -1; background: #DCE5D5; border-radius: 18px; padding: 22px 26px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;"><span style="font-size: 15px; color: #1E3B2C;"><strong>Can’t find what you need?</strong> We also supply sandalwood in bulk.</span><a href="Bulk.dc.html" style="font-weight: 700;">Send a bulk enquiry →</a></div>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,360px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1800}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { cat: 'Sandalwood' }; }
+renderVals() {
+const on = 'min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1.5px solid #1E3B2C; background: #1E3B2C; color: #FFFDF8; font-weight: 600; font-size: 14px; font-family: Manrope, sans-serif; cursor: pointer;';
+const off = 'min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1.5px solid #CFC3A5; background: #FFFDF8; color: #1E3B2C; font-weight: 600; font-size: 14px; font-family: Manrope, sans-serif; cursor: pointer;';
+const cats = ['All', 'Sandalwood', 'Herbal powders', 'Ghee and foods', 'Gift boxes'].map((label) => ({
+label, on: this.state.cat === label, style: this.state.cat === label ? on : off,
+pick: () => this.setState({ cat: label })
+}));
+return { cats, noop: (e) => { if (e && e.preventDefault) e.preventDefault(); } };
+}
+}
+</script>
+</body>
+</html>

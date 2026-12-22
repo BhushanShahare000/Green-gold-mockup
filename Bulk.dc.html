@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bulk enquiry and contact</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F1E3}
+a{color:#1E3B2C}a:hover{color:#8A6D24}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.in{min-height:48px;border-radius:12px;border:1px solid #CFC3A5;background:#fff;padding:0 14px;font-size:15px;font-family:Manrope,sans-serif;font-weight:400}
+</style>
+</helmet>
+<div style="font-family: Manrope, sans-serif; color: #1A1A1A; background: #F7F1E3; width: 100%;">
+<dc-import name="Header" hint-size="100%,116px"></dc-import>
+
+<section style="padding: 56px 0 88px;">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start;">
+<div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 20px;">
+<span style="font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.22em; font-weight: 600; color: #8A6D24;">WHOLESALE AND BULK</span>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 52px; font-weight: 600; line-height: 1.05; color: #1E3B2C;">Sandalwood and ghee in bulk, direct from source</h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4A44;">We supply logs, powder, chips and A2 ghee to businesses across India, with lab reports for every batch.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; font-size: 15px; font-weight: 600; color: #1E3B2C;">
+<li style="background: #DCE5D5; border-radius: 12px; padding: 14px 16px;">Temples</li>
+<li style="background: #DCE5D5; border-radius: 12px; padding: 14px 16px;">Ayurvedic brands</li>
+<li style="background: #DCE5D5; border-radius: 12px; padding: 14px 16px;">Salons and spas</li>
+<li style="background: #DCE5D5; border-radius: 12px; padding: 14px 16px;">Incense and perfume makers</li>
+<li style="background: #DCE5D5; border-radius: 12px; padding: 14px 16px;">Corporate gifting</li>
+<li style="background: #DCE5D5; border-radius: 12px; padding: 14px 16px;">Retailers</li>
+</ul>
+<div style="background: #1E3B2C; color: #F7F1E3; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 8px; font-size: 15px;">
+<strong style="font-family: 'Cormorant Garamond', serif; font-size: 24px; color: #E8C976;">Prefer to talk?</strong>
+<span>WhatsApp or call: +91 [NUMBER]</span><span>Email: [EMAIL]</span><span style="color: #D7DCCF;">[Unit address, City, State]</span>
+</div>
+</div>
+
+<form style="flex: 1 1 460px; background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box;">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; color: #1E3B2C;">Send an enquiry</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px;">
+<label class="f">Your name<input class="in"></label>
+<label class="f">Business name<input class="in"></label>
+<label class="f">Mobile number<input class="in" inputmode="numeric"></label>
+<label class="f">City<input class="in"></label>
+<label class="f">Product<select class="in"><option>Sandalwood powder</option><option>Sandalwood logs</option><option>Sandalwood chips</option><option>A2 ghee</option><option>Herbal powders</option></select></label>
+<label class="f">Quantity needed<input class="in" placeholder="e.g. 25 kg per month"></label>
+<label class="f" style="grid-column: 1 / -1;">Message<textarea class="in" rows="4" style="padding: 12px 14px; min-height: 110px; resize: vertical;"></textarea></label>
+</div>
+<button type="button" style="min-height: 54px; border-radius: 999px; border: 0; background: #1E3B2C; color: #FFFDF8; font-weight: 700; font-size: 16px; font-family: Manrope, sans-serif; cursor: pointer;">Send enquiry</button>
+<span style="font-size: 13px; color: #4A4A44; text-align: center;">We usually reply within [N] working hours.</span>
+</form>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,360px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1320}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

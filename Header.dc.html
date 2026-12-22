@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Header</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width: 100%; font-family: Manrope, sans-serif; color: #F7F1E3;">
+<div style="background: #142A1F; color: #E8D9A8; font-size: 13px; text-align: center; padding: 10px 16px;">Lab tested every batch · Free shipping across India on orders above ₹[AMOUNT]</div>
+<header style="background: #1E3B2C;">
+<div style="max-width: 1240px; margin: 0 auto; padding: 16px 24px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+<svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="25" r="19" fill="none" stroke="#C9A24A" stroke-width="1.6"/><text x="22" y="34" text-anchor="middle" font-family="Cormorant Garamond, serif" font-weight="700" font-size="26" fill="#C9A24A">G</text><path d="M38 12c-6 0-9 4-8 9 5 0 9-3 8-9z" fill="#C9A24A"/></svg>
+<span style="display: flex; flex-direction: column; line-height: 1;"><span style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 22px; color: #E8C976; letter-spacing: 0.06em;">GREEN GOLD</span><span style="font-family: Cinzel, serif; font-size: 10px; color: #C9A24A; letter-spacing: 0.42em; margin-top: 4px; font-weight: 600;">ORGANICS</span></span>
+</a>
+<nav aria-label="Main" style="display: flex; gap: 26px; flex-wrap: wrap; font-size: 15px; font-weight: 500;">
+<a href="Shop.dc.html" style="color: #F7F1E3; text-decoration: none;">Shop all</a>
+<a href="Shop.dc.html" style="color: #F7F1E3; text-decoration: none;">Sandalwood</a>
+<a href="Shop.dc.html" style="color: #F7F1E3; text-decoration: none;">Ghee &amp; foods</a>
+<a href="Main.dc.html#process" style="color: #F7F1E3; text-decoration: none;">Our process</a>
+<a href="LabReport.dc.html" style="color: #F7F1E3; text-decoration: none;">Lab reports</a>
+<a href="Bulk.dc.html" style="color: #F7F1E3; text-decoration: none;">Bulk orders</a>
+</nav>
+<div style="display: flex; gap: 8px; align-items: center;">
+<a href="Shop.dc.html" aria-label="Search" style="width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8D9A8" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
+<a href="Login.dc.html" aria-label="Account" style="width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E8D9A8" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></a>
+<a href="Cart.dc.html" aria-label="Cart" style="height: 44px; padding: 0 16px; border-radius: 999px; background: #C9A24A; color: #1E3B2C; display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 700; font-size: 14px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E3B2C" stroke-width="2" aria-hidden="true"><path d="M5 7h14l-1.5 12h-11z"/><path d="M9 7a3 3 0 016 0"/></svg>{{cartCount}}</a>
+</div>
+</div>
+</header>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"cartCount":{"editor":"int","default":2},"$preview":{"width":1440,"height":120}}'>
+class Component extends DCLogic {
+renderVals() {
+return { cartCount: this.props.cartCount ?? 2 };
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cart</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F1E3}
+a{color:#1E3B2C}a:hover{color:#8A6D24}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.slot{background:#E9E0CB;color:#6B5E3E;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;text-align:center}
+.qb{width:40px;height:44px;border:0;background:transparent;font-size:18px;cursor:pointer}
+</style>
+</helmet>
+<div style="font-family: Manrope, sans-serif; color: #1A1A1A; background: #F7F1E3; width: 100%;">
+<dc-import name="Header" hint-size="100%,116px"></dc-import>
+
+<section style="padding: 40px 0 88px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 28px;">
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 600; color: #1E3B2C;">Your cart</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start;">
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
+<div style="background: #DCE5D5; border-radius: 16px; padding: 16px 20px; display: flex; flex-direction: column; gap: 10px;">
+<span style="font-size: 14px; color: #1E3B2C;">You’re <strong>₹[X]</strong> away from free shipping</span>
+<div style="height: 8px; border-radius: 999px; background: #F7F1E3; overflow: hidden;"><div style="width: 70%; height: 100%; background: #1E3B2C;"></div></div>
+</div>
+
+<article style="background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 18px; padding: 18px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap;">
+<div data-picture-slot class="slot" style="width: 104px; height: 104px; border-radius: 12px;">Photo</div>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 4px;"><a href="Product.dc.html" style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; text-decoration: none;">Pure Sandalwood Powder</a><span style="font-size: 13px; color: #4A4A44;">100 g · Batch #[BATCH NO.]</span><button style="align-self: flex-start; border: 0; background: transparent; padding: 6px 0; color: #8A3B2B; font-size: 13px; font-weight: 600; cursor: pointer; font-family: Manrope, sans-serif;">Remove</button></div>
+<div style="display: flex; align-items: center; border: 1.5px solid #CFC3A5; border-radius: 999px;"><button class="qb" aria-label="Decrease quantity">−</button><span style="min-width: 24px; text-align: center; font-weight: 700;">1</span><button class="qb" aria-label="Increase quantity">+</button></div>
+<strong style="min-width: 100px; text-align: right; font-size: 18px;">₹[PRICE]</strong>
+</article>
+
+<article style="background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 18px; padding: 18px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap;">
+<div data-picture-slot class="slot" style="width: 104px; height: 104px; border-radius: 12px;">Photo</div>
+<div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 4px;"><a href="Product.dc.html" style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; text-decoration: none;">Desi A2 Ghee, Bilona Method</a><span style="font-size: 13px; color: #4A4A44;">500 ml · Batch #[BATCH NO.]</span><button style="align-self: flex-start; border: 0; background: transparent; padding: 6px 0; color: #8A3B2B; font-size: 13px; font-weight: 600; cursor: pointer; font-family: Manrope, sans-serif;">Remove</button></div>
+<div style="display: flex; align-items: center; border: 1.5px solid #CFC3A5; border-radius: 999px;"><button class="qb" aria-label="Decrease quantity">−</button><span style="min-width: 24px; text-align: center; font-weight: 700;">1</span><button class="qb" aria-label="Increase quantity">+</button></div>
+<strong style="min-width: 100px; text-align: right; font-size: 18px;">₹899</strong>
+</article>
+
+<a href="Shop.dc.html" style="font-weight: 600; font-size: 15px;">← Continue shopping</a>
+</div>
+
+<aside aria-label="Order summary" style="flex: 1 1 340px; max-width: 420px; background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box;">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; color: #1E3B2C;">Order summary</h2>
+<form style="display: flex; flex-direction: column; gap: 8px;"><label for="coupon" style="font-size: 14px; font-weight: 600;">Coupon code</label><div style="display: flex; gap: 8px;"><input id="coupon" placeholder="Enter code" style="flex: 1; min-width: 0; min-height: 46px; border-radius: 12px; border: 1px solid #CFC3A5; padding: 0 14px; font-size: 15px; font-family: Manrope, sans-serif;"><button type="button" style="min-height: 46px; padding: 0 18px; border-radius: 12px; border: 1.5px solid #1E3B2C; background: transparent; color: #1E3B2C; font-weight: 600; font-family: Manrope, sans-serif; cursor: pointer;">Apply</button></div></form>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; border-top: 1px solid #EADFC4; padding-top: 16px;">
+<div style="display: flex; justify-content: space-between;"><span>Subtotal</span><span>₹[SUBTOTAL]</span></div>
+<div style="display: flex; justify-content: space-between;"><span>Discount</span><span style="color: #2E6B45;">− ₹[DISCOUNT]</span></div>
+<div style="display: flex; justify-content: space-between;"><span>Shipping</span><span>Calculated at checkout</span></div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #EADFC4; padding-top: 16px;"><strong style="font-size: 17px;">Total</strong><strong style="font-size: 24px;">₹[TOTAL]</strong></div>
+<a href="Checkout.dc.html" style="min-height: 54px; border-radius: 999px; background: #1E3B2C; color: #FFFDF8; display: flex; align-items: center; justify-content: center; font-weight: 700; text-decoration: none; font-size: 16px;">Proceed to checkout</a>
+<span style="font-size: 13px; color: #4A4A44; text-align: center;">UPI · Cards · Netbanking · Cash on delivery</span>
+</aside>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,360px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1200}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

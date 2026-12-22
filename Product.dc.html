@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Product details</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F1E3}
+a{color:#1E3B2C}a:hover{color:#8A6D24}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.slot{background:#E9E0CB;color:#6B5E3E;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;text-align:center}
+.eb{font-family:Cinzel,serif;font-size:12px;letter-spacing:0.22em;font-weight:600;color:#8A6D24}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:38px;line-height:1.1;margin:0;color:#1E3B2C}
+.card{background:#FFFDF8;border:1px solid #EADFC4;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:#1A1A1A}
+</style>
+</helmet>
+<div style="font-family: Manrope, sans-serif; color: #1A1A1A; background: #F7F1E3; width: 100%;">
+<dc-import name="Header" hint-size="100%,116px"></dc-import>
+
+<section style="padding: 32px 0 72px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 24px;">
+<nav aria-label="Breadcrumb" style="font-size: 13px; color: #4A4A44;"><a href="Main.dc.html">Home</a> / <a href="Shop.dc.html">Sandalwood</a> / Pure Sandalwood Powder</nav>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start;">
+
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 12px;">
+<div style="position: relative;"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 22px;">Main product photo</div><span style="position: absolute; top: 16px; left: 16px; background: #1E3B2C; color: #E8C976; font-size: 12px; font-weight: 600; padding: 7px 14px; border-radius: 999px;">Lab report inside</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;">
+<div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 14px; box-shadow: inset 0 0 0 2px #1E3B2C;">Pack</div>
+<div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 14px;">Texture</div>
+<div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 14px;">In use</div>
+<div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 14px;">Process video</div>
+</div>
+</div>
+
+<div style="flex: 1 1 440px; display: flex; flex-direction: column; gap: 20px;">
+<span class="eb">SANDALWOOD</span>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 52px; font-weight: 600; line-height: 1.05; color: #1E3B2C;">Pure Sandalwood Powder</h1>
+<div style="display: flex; gap: 10px; align-items: center; font-size: 14px; color: #4A4A44;"><span aria-hidden="true" style="color: #B8902F; letter-spacing: 2px;">★★★★★</span><a href="#reviews">[N] reviews</a><span>·</span><span>Batch #[BATCH NO.]</span></div>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #33302A;">Finely ground from sandalwood processed in our own unit. Nothing added: no fillers, no colour, no synthetic fragrance.</p>
+<div style="display: flex; gap: 12px; align-items: baseline;"><strong style="font-size: 30px;">₹{{price}}</strong><span style="font-size: 16px; color: #6E6A5E; text-decoration: line-through;">₹[MRP]</span><span style="font-size: 13px; color: #4A4A44;">Inclusive of all taxes</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px;"><span style="font-weight: 600; font-size: 14px;">Pack size</span>
+<div style="display: flex; gap: 10px; flex-wrap: wrap;"><sc-for list="{{ sizes }}" as="s" hint-placeholder-count="3"><button onClick="{{ s.pick }}" aria-pressed="{{ s.on }}" style="{{ s.style }}">{{ s.label }}</button></sc-for></div>
+</div>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+<div style="display: flex; align-items: center; border: 1.5px solid #CFC3A5; border-radius: 999px; background: #FFFDF8;"><button aria-label="Decrease quantity" onClick="{{ dec }}" style="width: 48px; height: 50px; border: 0; background: transparent; font-size: 20px; cursor: pointer;">−</button><span aria-live="polite" style="min-width: 28px; text-align: center; font-weight: 700;">{{qty}}</span><button aria-label="Increase quantity" onClick="{{ inc }}" style="width: 48px; height: 50px; border: 0; background: transparent; font-size: 20px; cursor: pointer;">+</button></div>
+<a href="Cart.dc.html" style="flex: 1 1 180px; min-height: 52px; border-radius: 999px; background: #1E3B2C; color: #FFFDF8; display: flex; align-items: center; justify-content: center; font-weight: 600; text-decoration: none;">Add to cart</a>
+<a href="Checkout.dc.html" style="flex: 1 1 160px; min-height: 52px; border-radius: 999px; background: #C9A24A; color: #1E3B2C; display: flex; align-items: center; justify-content: center; font-weight: 700; text-decoration: none;">Buy now</a>
+</div>
+<form onSubmit="{{ noop }}" style="background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px;">
+<label for="pin" style="font-weight: 600; font-size: 14px;">Check delivery to your pincode</label>
+<div style="display: flex; gap: 10px;"><input id="pin" inputmode="numeric" placeholder="e.g. 440001" style="flex: 1; min-width: 0; min-height: 46px; border-radius: 12px; border: 1px solid #CFC3A5; padding: 0 14px; font-size: 15px; font-family: Manrope, sans-serif;"><button type="submit" style="min-height: 46px; padding: 0 18px; border-radius: 12px; border: 1.5px solid #1E3B2C; background: transparent; color: #1E3B2C; font-weight: 600; font-family: Manrope, sans-serif; cursor: pointer;">Check</button></div>
+<span style="font-size: 13px; color: #2E6B45;">Delivery in [X to Y] days · Cash on delivery available</span>
+</form>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; font-size: 13px; text-align: center;">
+<div style="background: #DCE5D5; border-radius: 12px; padding: 12px 8px; color: #1E3B2C; font-weight: 600;">Lab tested batch</div>
+<div style="background: #DCE5D5; border-radius: 12px; padding: 12px 8px; color: #1E3B2C; font-weight: 600;">Made in our unit</div>
+<div style="background: #DCE5D5; border-radius: 12px; padding: 12px 8px; color: #1E3B2C; font-weight: 600;">Secure payments</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 0 0 72px;">
+<div class="wrap">
+<div role="tablist" aria-label="Product information" style="display: flex; gap: 6px; flex-wrap: wrap; border-bottom: 1px solid #D9CDB0;">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4"><button role="tab" aria-selected="{{ t.on }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button></sc-for>
+</div>
+<div style="background: #FFFDF8; border: 1px solid #EADFC4; border-top: 0; border-radius: 0 0 18px 18px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px;">
+<sc-if value="{{ showDesc }}" hint-placeholder-val="{{ true }}"><div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.7; color: #33302A;"><p style="margin: 0;">Our sandalwood is cleaned, cut and ground in small batches, then sealed straight away so the natural aroma stays in.</p><p style="margin: 0;"><strong>Ingredients:</strong> 100% sandalwood (Santalum album). <strong>Shelf life:</strong> [MONTHS] months. <strong>Origin:</strong> [STATE], India.</p></div></sc-if>
+<sc-if value="{{ showUse }}"><ol style="flex: 1 1 520px; margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.6;"><li>Mix 1 teaspoon with rose water or milk into a smooth paste.</li><li>Apply evenly and leave for 10 to 15 minutes.</li><li>Rinse with lukewarm water. For puja, use as a tilak paste.</li></ol></sc-if>
+<sc-if value="{{ showLab }}"><div style="flex: 1 1 520px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap;"><div data-picture-slot class="slot" style="width: 160px; height: 200px; border-radius: 12px;">Report preview</div><div style="display: flex; flex-direction: column; gap: 10px;"><strong style="font-size: 17px;">Batch #[BATCH NO.] · Tested [DATE]</strong><span style="font-size: 14px; color: #4A4A44;">Tested by [LAB NAME]</span><a href="LabReport.dc.html" style="font-weight: 700;">View full lab report →</a></div></div></sc-if>
+<sc-if value="{{ showShip }}"><ul style="flex: 1 1 520px; margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.6;"><li>Ships in [N] business days, tracked with WhatsApp updates.</li><li>Free shipping on orders above ₹[AMOUNT].</li><li>Returns accepted for damaged or wrong items within [N] days.</li></ul></sc-if>
+</div>
+</div>
+</section>
+
+<section id="reviews" style="padding: 0 0 72px;">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 32px;">
+<div style="flex: 1 1 280px; max-width: 340px; display: flex; flex-direction: column; gap: 10px;"><span class="eb">REVIEWS</span><h2 class="h2">[4.X] out of 5</h2><span style="font-size: 14px; color: #4A4A44;">Based on [N] verified buyers</span><a href="Account.dc.html" style="align-self: flex-start; margin-top: 8px; min-height: 46px; padding: 0 22px; border-radius: 999px; border: 1.5px solid #1E3B2C; display: flex; align-items: center; font-weight: 600; text-decoration: none;">Write a review</a></div>
+<div style="flex: 999 1 520px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
+<figure style="margin: 0; background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px;"><span aria-label="5 out of 5 stars" role="img" style="color: #B8902F;">★★★★★</span><blockquote style="margin: 0; font-size: 15px; line-height: 1.6;">[Real customer review]</blockquote><figcaption style="font-size: 13px; color: #4A4A44;"><strong style="color: #1A1A1A;">[Name]</strong> · [City] · Verified buyer</figcaption></figure>
+<figure style="margin: 0; background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px;"><span aria-label="5 out of 5 stars" role="img" style="color: #B8902F;">★★★★★</span><blockquote style="margin: 0; font-size: 15px; line-height: 1.6;">[Real customer review]</blockquote><figcaption style="font-size: 13px; color: #4A4A44;"><strong style="color: #1A1A1A;">[Name]</strong> · [City] · Verified buyer</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section style="padding: 0 0 88px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 24px;">
+<h2 class="h2">You may also like</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px;">
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 4 / 3;">Product photo</div><div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #1E3B2C;">Sandalwood Face Pack</span><strong>₹[PRICE]</strong></div></a>
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 4 / 3;">Product photo</div><div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #1E3B2C;">Sandalwood Chips</span><strong>₹[PRICE]</strong></div></a>
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 4 / 3;">Product photo</div><div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #1E3B2C;">Desi A2 Ghee, 500 ml</span><strong>₹899</strong></div></a>
+<a class="card" href="Product.dc.html"><div data-picture-slot class="slot" style="width: 100%; aspect-ratio: 4 / 3;">Product photo</div><div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: #1E3B2C;">Sandalwood Gift Box</span><strong>₹[PRICE]</strong></div></a>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,360px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2550}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { size: '100 g', qty: 1, tab: 'Description' }; }
+renderVals() {
+const pill = (on) => 'min-height: 46px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 14px; font-family: Manrope, sans-serif; cursor: pointer; border: 1.5px solid ' + (on ? '#1E3B2C; background: #1E3B2C; color: #FFFDF8;' : '#CFC3A5; background: #FFFDF8; color: #1E3B2C;');
+const tab = (on) => 'min-height: 48px; padding: 0 22px; border: 0; border-radius: 12px 12px 0 0; font-weight: 600; font-size: 15px; font-family: Manrope, sans-serif; cursor: pointer; ' + (on ? 'background: #FFFDF8; color: #1E3B2C; box-shadow: inset 0 -3px 0 #C9A24A;' : 'background: transparent; color: #4A4A44;');
+const prices = { '50 g': '[PRICE 50 g]', '100 g': '[PRICE 100 g]', '250 g': '[PRICE 250 g]' };
+const sizes = Object.keys(prices).map((label) => ({ label, on: this.state.size === label, style: pill(this.state.size === label), pick: () => this.setState({ size: label }) }));
+const tabs = ['Description', 'How to use', 'Lab report', 'Shipping and returns'].map((label) => ({ label, on: this.state.tab === label, style: tab(this.state.tab === label), pick: () => this.setState({ tab: label }) }));
+const t = this.state.tab;
+return {
+sizes, tabs, price: prices[this.state.size], qty: this.state.qty,
+inc: () => this.setState({ qty: this.state.qty + 1 }),
+dec: () => this.setState({ qty: Math.max(1, this.state.qty - 1) }),
+showDesc: t === 'Description', showUse: t === 'How to use', showLab: t === 'Lab report', showShip: t === 'Shipping and returns',
+noop: (e) => { if (e && e.preventDefault) e.preventDefault(); }
+};
+}
+}
+</script>
+</body>
+</html>

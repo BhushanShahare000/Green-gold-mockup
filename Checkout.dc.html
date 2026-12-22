@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Checkout</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F1E3}
+a{color:#1E3B2C}a:hover{color:#8A6D24}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.box{background:#FFFDF8;border:1px solid #EADFC4;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.st{margin:0;font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;color:#1E3B2C}
+.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.in{min-height:48px;border-radius:12px;border:1px solid #CFC3A5;background:#fff;padding:0 14px;font-size:15px;font-family:Manrope,sans-serif;font-weight:400}
+.slot{background:#E9E0CB;color:#6B5E3E;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600}
+</style>
+</helmet>
+<div style="font-family: Manrope, sans-serif; color: #1A1A1A; background: #F7F1E3; width: 100%;">
+<header style="background: #1E3B2C;"><div class="wrap" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 18px; padding-bottom: 18px; flex-wrap: wrap;">
+<a href="Main.dc.html" style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 24px; color: #E8C976; letter-spacing: 0.06em; text-decoration: none;">GREEN GOLD</a>
+<span style="display: flex; gap: 8px; align-items: center; color: #E8D9A8; font-size: 14px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E8D9A8" stroke-width="1.8" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Secure checkout</span>
+</div></header>
+
+<section style="padding: 40px 0 88px;">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start;">
+<form onSubmit="{{ noop }}" style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 46px; font-weight: 600; color: #1E3B2C;">Checkout</h1>
+
+<div class="box">
+<h2 class="st">1. Contact</h2>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end;">
+<label class="f" style="flex: 1 1 260px;">Mobile number<input class="in" value="+91 98XXX XXXXX"></label>
+<button type="button" style="min-height: 48px; padding: 0 20px; border-radius: 12px; border: 1.5px solid #1E3B2C; background: transparent; color: #1E3B2C; font-weight: 600; font-family: Manrope, sans-serif; cursor: pointer;">Send OTP</button>
+</div>
+<span style="font-size: 13px; color: #2E6B45; font-weight: 600;">✓ Number verified. Order updates will come on WhatsApp.</span>
+<label class="f">Email (optional)<input class="in" type="email" placeholder="you@example.com"></label>
+</div>
+
+<div class="box">
+<h2 class="st">2. Delivery address</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;">
+<label class="f">Full name<input class="in"></label>
+<label class="f">Pincode<input class="in" inputmode="numeric"></label>
+<label class="f" style="grid-column: 1 / -1;">House, building, street<input class="in"></label>
+<label class="f">Area / landmark<input class="in"></label>
+<label class="f">City<input class="in"></label>
+<label class="f">State<select class="in"><option>Maharashtra</option><option>Karnataka</option><option>Delhi</option></select></label>
+</div>
+<label style="display: flex; gap: 10px; align-items: center; font-size: 14px;"><input type="checkbox" checked> Save this address for next time</label>
+</div>
+
+<div class="box">
+<h2 class="st">3. Payment</h2>
+<div role="radiogroup" aria-label="Payment method" style="display: flex; flex-direction: column; gap: 10px;">
+<sc-for list="{{ methods }}" as="m" hint-placeholder-count="4">
+<button type="button" role="radio" aria-checked="{{ m.on }}" onClick="{{ m.pick }}" style="{{ m.style }}"><span style="{{ m.dot }}"></span><span style="display: flex; flex-direction: column; gap: 2px; text-align: left;"><strong style="font-size: 15px;">{{ m.label }}</strong><span style="font-size: 13px; color: #4A4A44; font-weight: 400;">{{ m.sub }}</span></span></button>
+</sc-for>
+</div>
+<sc-if value="{{ isCod }}"><span style="font-size: 13px; background: #F3EBD5; border-radius: 10px; padding: 10px 14px; color: #5A4718;">We’ll send a one time code to confirm your COD order. A COD fee of ₹[FEE] may apply.</span></sc-if>
+</div>
+</form>
+
+<aside aria-label="Order summary" style="flex: 1 1 340px; max-width: 420px; background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box;">
+<h2 class="st">Order summary</h2>
+<div style="display: flex; gap: 14px; align-items: center;"><div data-picture-slot class="slot" style="width: 64px; height: 64px; border-radius: 10px;">Photo</div><span style="flex: 1; font-size: 14px;"><strong>Pure Sandalwood Powder</strong><br>100 g × 1</span><span style="font-weight: 600;">₹[PRICE]</span></div>
+<div style="display: flex; gap: 14px; align-items: center;"><div data-picture-slot class="slot" style="width: 64px; height: 64px; border-radius: 10px;">Photo</div><span style="flex: 1; font-size: 14px;"><strong>Desi A2 Ghee</strong><br>500 ml × 1</span><span style="font-weight: 600;">₹899</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; border-top: 1px solid #EADFC4; padding-top: 16px;">
+<div style="display: flex; justify-content: space-between;"><span>Subtotal</span><span>₹[SUBTOTAL]</span></div>
+<div style="display: flex; justify-content: space-between;"><span>Shipping</span><span>{{shipping}}</span></div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #EADFC4; padding-top: 16px;"><strong style="font-size: 17px;">Total</strong><strong style="font-size: 24px;">₹[TOTAL]</strong></div>
+<a href="OrderConfirmed.dc.html" style="min-height: 54px; border-radius: 999px; background: #1E3B2C; color: #FFFDF8; display: flex; align-items: center; justify-content: center; font-weight: 700; text-decoration: none; font-size: 16px;">{{cta}}</a>
+<span style="font-size: 12px; color: #4A4A44; text-align: center;">Payments secured by Razorpay. By placing this order you agree to our terms.</span>
+</aside>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1400}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { pay: 'upi' }; }
+renderVals() {
+const list = [
+{ id: 'upi', label: 'UPI', sub: 'Google Pay, PhonePe, Paytm and more' },
+{ id: 'card', label: 'Credit or debit card', sub: 'Visa, Mastercard, RuPay' },
+{ id: 'nb', label: 'Netbanking', sub: 'All major Indian banks' },
+{ id: 'cod', label: 'Cash on delivery', sub: 'Pay when your order arrives' }
+];
+const methods = list.map((m) => {
+const on = this.state.pay === m.id;
+return { ...m, on,
+style: 'display: flex; gap: 14px; align-items: center; width: 100%; min-height: 64px; padding: 12px 18px; border-radius: 14px; cursor: pointer; font-family: Manrope, sans-serif; color: #1A1A1A; ' + (on ? 'border: 2px solid #1E3B2C; background: #F1F5EE;' : 'border: 1px solid #CFC3A5; background: #fff;'),
+dot: 'width: 18px; height: 18px; border-radius: 50%; flex-shrink: 0; box-sizing: border-box; ' + (on ? 'border: 6px solid #1E3B2C;' : 'border: 2px solid #9A8F72;'),
+pick: () => this.setState({ pay: m.id }) };
+});
+const cod = this.state.pay === 'cod';
+return { methods, isCod: cod, shipping: 'Free', cta: cod ? 'Place COD order' : 'Pay ₹[TOTAL]', noop: (e) => { if (e && e.preventDefault) e.preventDefault(); } };
+}
+}
+</script>
+</body>
+</html>

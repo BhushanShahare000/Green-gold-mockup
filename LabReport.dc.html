@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lab report lookup</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F1E3}
+a{color:#1E3B2C}a:hover{color:#8A6D24}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.slot{background:#E9E0CB;color:#6B5E3E;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;text-align:center}
+.td{padding:14px 18px;border-top:1px solid #EADFC4}
+</style>
+</helmet>
+<div style="font-family: Manrope, sans-serif; color: #1A1A1A; background: #F7F1E3; width: 100%;">
+<dc-import name="Header" hint-size="100%,116px"></dc-import>
+
+<section style="background: #1E3B2C; color: #F7F1E3; padding: 64px 0;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center;">
+<span style="font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.22em; font-weight: 600; color: #C9A24A;">PROOF OF PURITY</span>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 54px; font-weight: 600; line-height: 1.05; color: #FFFDF8;">Check the lab report for your pack</h1>
+<p style="margin: 0; font-size: 17px; color: #D7DCCF; max-width: 560px; line-height: 1.6;">The batch number is printed on the back of every pack, next to the date of packing.</p>
+<form style="display: flex; gap: 10px; flex-wrap: wrap; width: 100%; max-width: 560px;">
+<label for="b" style="position: absolute; left: -9999px;">Batch number</label>
+<input id="b" value="GGO[0000]" style="flex: 1 1 240px; min-height: 56px; border-radius: 999px; border: 0; padding: 0 24px; font-size: 17px; font-family: Manrope, sans-serif;">
+<button type="button" style="min-height: 56px; padding: 0 28px; border-radius: 999px; border: 0; background: #C9A24A; color: #1E3B2C; font-weight: 700; font-size: 15px; font-family: Manrope, sans-serif; cursor: pointer;">View report</button>
+</form>
+</div>
+</section>
+
+<section style="padding: 56px 0 88px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 24px;">
+<div style="background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 22px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px;">
+<div data-picture-slot class="slot" style="flex: 0 0 220px; height: 290px; border-radius: 14px;">Lab report (PDF preview)</div>
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px;">
+<div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;"><span style="background: #DCE5D5; color: #1E3B2C; font-weight: 700; font-size: 13px; padding: 7px 14px; border-radius: 999px;">✓ Report verified</span><span style="font-size: 13px; color: #4A4A44;">Batch #GGO[0000]</span></div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600; color: #1E3B2C;">Pure Sandalwood Powder, 100 g</h2>
+<div style="overflow-x: auto; border: 1px solid #EADFC4; border-radius: 14px;">
+<table style="width: 100%; border-collapse: collapse; font-size: 14px; min-width: 420px;">
+<thead><tr style="text-align: left; color: #4A4A44; background: #F7F1E3;"><th style="padding: 12px 18px; font-weight: 600;">Test</th><th style="padding: 12px 18px; font-weight: 600;">Result</th></tr></thead>
+<tbody>
+<tr><td class="td">[Test parameter]</td><td class="td">[Result]</td></tr>
+<tr><td class="td">[Test parameter]</td><td class="td">[Result]</td></tr>
+<tr><td class="td">[Test parameter]</td><td class="td">[Result]</td></tr>
+</tbody>
+</table>
+</div>
+<span style="font-size: 14px; color: #4A4A44;">Tested by [LAB NAME] on [DATE] · Packed on [DATE]</span>
+<a href="LabReport.dc.html" style="align-self: flex-start; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #1E3B2C; color: #FFFDF8; display: flex; align-items: center; font-weight: 600; text-decoration: none;">Download full report (PDF)</a>
+</div>
+</div>
+<div style="background: #DCE5D5; border-radius: 18px; padding: 22px 26px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center;"><span style="font-size: 15px; color: #1E3B2C;"><strong>Can’t find your batch number?</strong> Send us a photo of the pack on WhatsApp.</span><a href="Bulk.dc.html" style="font-weight: 700;">Contact us →</a></div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,360px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1450}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

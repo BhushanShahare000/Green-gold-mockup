@@ -1,0 +1,362 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 4700,
+      "title": "Homepage",
+      "expand": "fill"
+    },
+    {
+      "file": "Shop.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1800,
+      "title": "Shop and search results",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Product.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 2550,
+      "title": "Product details",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Cart.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1200,
+      "title": "Cart",
+      "expand": "fill"
+    },
+    {
+      "file": "Checkout.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 1400,
+      "title": "Checkout",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "OrderConfirmed.dc.html",
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 1450,
+      "title": "Order confirmed",
+      "expand": "fill"
+    },
+    {
+      "file": "Login.dc.html",
+      "x": 0,
+      "y": 4820,
+      "w": 1440,
+      "h": 1100,
+      "title": "Login with OTP",
+      "expand": "fill"
+    },
+    {
+      "file": "Account.dc.html",
+      "x": 1520,
+      "y": 4820,
+      "w": 1440,
+      "h": 1350,
+      "title": "My account and order tracking",
+      "expand": "fill"
+    },
+    {
+      "file": "LabReport.dc.html",
+      "x": 3040,
+      "y": 4820,
+      "w": 1440,
+      "h": 1450,
+      "title": "Lab report lookup",
+      "expand": "fill"
+    },
+    {
+      "file": "Bulk.dc.html",
+      "x": 4560,
+      "y": 4820,
+      "w": 1440,
+      "h": 1320,
+      "title": "Bulk enquiry and contact",
+      "expand": "fill"
+    },
+    {
+      "file": "Header.dc.html",
+      "x": 6080,
+      "y": 4820,
+      "w": 1440,
+      "h": 120,
+      "title": "Component: Header"
+    },
+    {
+      "file": "Footer.dc.html",
+      "x": 6080,
+      "y": 5060,
+      "w": 1440,
+      "h": 360,
+      "title": "Component: Footer"
+    },
+    {
+      "file": "Home2.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 4900,
+      "title": "Homepage",
+      "expand": "fill",
+      "page": "v2",
+      "is_interactive": true
+    },
+    {
+      "file": "Shop2.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 2050,
+      "title": "Shop and search",
+      "expand": "fill",
+      "page": "v2",
+      "is_interactive": true
+    },
+    {
+      "file": "Product2.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 3100,
+      "title": "Product details",
+      "expand": "fill",
+      "page": "v2",
+      "is_interactive": true
+    },
+    {
+      "file": "Cart2.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1320,
+      "title": "Cart",
+      "expand": "fill",
+      "page": "v2"
+    },
+    {
+      "file": "Checkout2.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 1200,
+      "title": "Checkout",
+      "expand": "fill",
+      "page": "v2",
+      "is_interactive": true
+    },
+    {
+      "file": "Order2.dc.html",
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 1400,
+      "title": "Order confirmed",
+      "expand": "fill",
+      "page": "v2"
+    },
+    {
+      "file": "Login2.dc.html",
+      "x": 0,
+      "y": 5020,
+      "w": 1440,
+      "h": 1250,
+      "title": "Login with OTP",
+      "expand": "fill",
+      "page": "v2"
+    },
+    {
+      "file": "Account2.dc.html",
+      "x": 1520,
+      "y": 5020,
+      "w": 1440,
+      "h": 1420,
+      "title": "My account and tracking",
+      "expand": "fill",
+      "page": "v2"
+    },
+    {
+      "file": "Lab2.dc.html",
+      "x": 3040,
+      "y": 5020,
+      "w": 1440,
+      "h": 1520,
+      "title": "Lab report lookup",
+      "expand": "fill",
+      "page": "v2"
+    },
+    {
+      "file": "Bulk2.dc.html",
+      "x": 4560,
+      "y": 5020,
+      "w": 1440,
+      "h": 1700,
+      "title": "Bulk enquiry and contact",
+      "expand": "fill",
+      "page": "v2"
+    },
+    {
+      "file": "Header2.dc.html",
+      "x": 6080,
+      "y": 5020,
+      "w": 1440,
+      "h": 160,
+      "title": "Component: Header",
+      "page": "v2"
+    },
+    {
+      "file": "Footer2.dc.html",
+      "x": 6080,
+      "y": 5300,
+      "w": 1440,
+      "h": 460,
+      "title": "Component: Footer",
+      "page": "v2"
+    },
+    {
+      "file": "SiteHome.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 6100,
+      "title": "Homepage",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteHome2.dc.html",
+      "x": 0,
+      "y": 6220,
+      "w": 1440,
+      "h": 5600,
+      "title": "Homepage (part 2)",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteShop.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 3827,
+      "title": "Shop",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteProduct.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 2838,
+      "title": "Product details",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteCart.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1278,
+      "title": "Cart",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteCheckout.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 1769,
+      "title": "Checkout",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteOrderSuccess.dc.html",
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 1571,
+      "title": "Order success",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteAbout.dc.html",
+      "x": 9120,
+      "y": 0,
+      "w": 1440,
+      "h": 2485,
+      "title": "About",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteContact.dc.html",
+      "x": 10640,
+      "y": 0,
+      "w": 1440,
+      "h": 1346,
+      "title": "Contact",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteWishlist.dc.html",
+      "x": 12160,
+      "y": 0,
+      "w": 1440,
+      "h": 992,
+      "title": "Wishlist",
+      "expand": "fill",
+      "page": "v3"
+    },
+    {
+      "file": "SiteAdmin.dc.html",
+      "x": 13680,
+      "y": 0,
+      "w": 1440,
+      "h": 1347,
+      "title": "Admin",
+      "expand": "fill",
+      "page": "v3"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [
+    {
+      "id": "v1",
+      "name": "Version 1"
+    },
+    {
+      "id": "v2",
+      "name": "Version 2"
+    },
+    {
+      "id": "v3",
+      "name": "Our Site"
+    }
+  ]
+}

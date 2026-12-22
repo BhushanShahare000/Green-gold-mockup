@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My account</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F1E3}
+a{color:#1E3B2C}a:hover{color:#8A6D24}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.nav{display:flex;align-items:center;min-height:46px;padding:0 16px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px}
+.dot{width:14px;height:14px;border-radius:50%;flex-shrink:0;margin-top:3px}
+</style>
+</helmet>
+<div style="font-family: Manrope, sans-serif; color: #1A1A1A; background: #F7F1E3; width: 100%;">
+<dc-import name="Header" hint-size="100%,116px"></dc-import>
+
+<section style="padding: 40px 0 88px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 28px;">
+<div><span style="font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.22em; font-weight: 600; color: #8A6D24;">MY ACCOUNT</span><h1 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 46px; font-weight: 600; color: #1E3B2C;">Namaste, [Name]</h1></div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start;">
+<nav aria-label="Account" style="flex: 1 1 220px; max-width: 260px; background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 18px; padding: 12px; display: flex; flex-direction: column; gap: 4px; box-sizing: border-box;">
+<a class="nav" href="Account.dc.html" aria-current="page" style="background: #1E3B2C; color: #FFFDF8;">My orders</a>
+<a class="nav" href="Account.dc.html" style="color: #1E3B2C;">Addresses</a>
+<a class="nav" href="Account.dc.html" style="color: #1E3B2C;">My reviews</a>
+<a class="nav" href="Account.dc.html" style="color: #1E3B2C;">Profile</a>
+<a class="nav" href="Main.dc.html" style="color: #8A3B2B;">Log out</a>
+</nav>
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
+<article style="background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 22px;">
+<div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center;">
+<div><strong style="font-size: 17px;">Order #GGO[00000]</strong><div style="font-size: 13px; color: #4A4A44; margin-top: 4px;">Placed [DATE] · 2 items · ₹[TOTAL]</div></div>
+<span style="background: #F3EBD5; color: #5A4718; font-size: 13px; font-weight: 700; padding: 8px 14px; border-radius: 999px;">In transit</span>
+</div>
+<ol aria-label="Tracking" style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px;">
+<li style="display: flex; gap: 14px;"><span class="dot" style="background: #1E3B2C;"></span><span style="font-size: 14px;"><strong>Out for delivery</strong> expected [DATE]<br><span style="color: #4A4A44;">Courier: [COURIER] · AWB [NUMBER]</span></span></li>
+<li style="display: flex; gap: 14px;"><span class="dot" style="background: #1E3B2C;"></span><span style="font-size: 14px;"><strong>Shipped</strong> from our unit · [DATE, TIME]</span></li>
+<li style="display: flex; gap: 14px;"><span class="dot" style="background: #1E3B2C;"></span><span style="font-size: 14px;"><strong>Packed</strong> and sealed · [DATE, TIME]</span></li>
+<li style="display: flex; gap: 14px;"><span class="dot" style="background: #1E3B2C;"></span><span style="font-size: 14px;"><strong>Order confirmed</strong> · [DATE, TIME]</span></li>
+</ol>
+<div style="display: flex; gap: 10px; flex-wrap: wrap;">
+<a href="Account.dc.html" style="min-height: 46px; padding: 0 20px; border-radius: 999px; background: #1E3B2C; color: #FFFDF8; display: flex; align-items: center; font-weight: 600; text-decoration: none;">Track on courier site</a>
+<a href="Account.dc.html" style="min-height: 46px; padding: 0 20px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px #1E3B2C; display: flex; align-items: center; font-weight: 600; text-decoration: none;">Download invoice</a>
+<a href="Bulk.dc.html" style="min-height: 46px; padding: 0 20px; border-radius: 999px; display: flex; align-items: center; font-weight: 600;">Need help?</a>
+</div>
+</article>
+
+<h2 style="margin: 8px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; color: #1E3B2C;">Past orders</h2>
+<div style="overflow-x: auto; background: #FFFDF8; border: 1px solid #EADFC4; border-radius: 18px;">
+<table style="width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px;">
+<thead><tr style="text-align: left; color: #4A4A44;"><th style="padding: 14px 20px; font-weight: 600;">Order</th><th style="padding: 14px 20px; font-weight: 600;">Date</th><th style="padding: 14px 20px; font-weight: 600;">Total</th><th style="padding: 14px 20px; font-weight: 600;">Status</th><th style="padding: 14px 20px;"><span style="position: absolute; left: -9999px;">Action</span></th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #EADFC4;"><td style="padding: 16px 20px; font-weight: 600;">#GGO[00000]</td><td style="padding: 16px 20px;">[DATE]</td><td style="padding: 16px 20px;">₹[TOTAL]</td><td style="padding: 16px 20px; color: #2E6B45; font-weight: 600;">Delivered</td><td style="padding: 16px 20px; text-align: right;"><a href="Product.dc.html" style="font-weight: 700;">Buy again</a></td></tr>
+<tr style="border-top: 1px solid #EADFC4;"><td style="padding: 16px 20px; font-weight: 600;">#GGO[00000]</td><td style="padding: 16px 20px;">[DATE]</td><td style="padding: 16px 20px;">₹[TOTAL]</td><td style="padding: 16px 20px; color: #2E6B45; font-weight: 600;">Delivered</td><td style="padding: 16px 20px; text-align: right;"><a href="Product.dc.html" style="font-weight: 700;">Buy again</a></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer" hint-size="100%,360px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

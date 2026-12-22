@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Order confirmed v2</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8}
+a{color:#1E3B2C}
+.stp{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;font-weight:700}
+.dot{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+</style>
+</helmet>
+<div style="font-family: Montserrat, sans-serif; color: #282828; background: #FFFDF8; width: 100%;">
+<dc-import name="Header2" hint-size="100%,158px"></dc-import>
+
+<section style="padding: 56px 24px 80px;">
+<div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; align-items: center; text-align: center;">
+<div style="width: 84px; height: 84px; border-radius: 50%; background: #DCE5D5; display: flex; align-items: center; justify-content: center;"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1E3B2C" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></div>
+<span style="font-family: Caveat, cursive; font-size: 30px; font-weight: 700; color: #A8842F; margin-bottom: -16px;">thank you!</span>
+<h1 style="margin: 0; font-size: 34px; font-weight: 800; color: #1E3B2C;">Your Order Is Confirmed</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A463D; font-weight: 500;">Order <strong>#GGO[00000]</strong> is being packed. We’ll send tracking updates to your WhatsApp.</p>
+<ol aria-label="Order progress" style="list-style: none; margin: 0; padding: 24px 16px; width: 100%; box-sizing: border-box; background: #fff; border: 1px solid #EDE5D2; border-radius: 18px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px;">
+<li class="stp" style="color: #1E3B2C;"><span class="dot" style="background: #1E3B2C; color: #F3E2A9;">✓</span>Confirmed</li>
+<li class="stp" style="color: #7A7466;"><span class="dot" style="border: 2px solid #D9CDB0;"></span>Packed</li>
+<li class="stp" style="color: #7A7466;"><span class="dot" style="border: 2px solid #D9CDB0;"></span>Shipped</li>
+<li class="stp" style="color: #7A7466;"><span class="dot" style="border: 2px solid #D9CDB0;"></span>Delivered</li>
+</ol>
+<div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; text-align: left; font-size: 13px;">
+<div style="background: #F4EEDF; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 4px;"><strong style="font-size: 14px; color: #1E3B2C;">Delivering To</strong><span>[Name], [Address], [City] [Pincode]</span></div>
+<div style="background: #F4EEDF; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 4px;"><strong style="font-size: 14px; color: #1E3B2C;">Payment</strong><span>UPI · ₹[TOTAL] paid</span><span>Expected by [DATE]</span></div>
+</div>
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;">
+<a href="Account2.dc.html" style="min-height: 50px; padding: 0 28px; border-radius: 999px; background: #1E3B2C; color: #F3E2A9; display: flex; align-items: center; font-weight: 800; text-decoration: none;">Track Order</a>
+<a href="Shop2.dc.html" style="min-height: 50px; padding: 0 28px; border-radius: 999px; box-shadow: inset 0 0 0 2px #1E3B2C; display: flex; align-items: center; font-weight: 800; text-decoration: none;">Continue Shopping</a>
+</div>
+<div style="width: 100%; box-sizing: border-box; background: #1E3B2C; color: #F7F1E3; border-radius: 18px; padding: 22px 24px; display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; align-items: center; text-align: left;"><span style="font-size: 14px; font-weight: 600;">Every pack has a batch number. Check its lab report when it arrives.</span><a href="Lab2.dc.html" style="color: #F3E2A9; font-weight: 800;">Lab Reports ›</a></div>
+</div>
+</section>
+
+<dc-import name="Footer2" hint-size="100%,430px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1400}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

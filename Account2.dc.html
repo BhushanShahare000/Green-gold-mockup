@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My account v2</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8}
+a{color:#1E3B2C}
+.w{max-width:1180px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.tab{display:flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:700;font-size:13px;text-decoration:none}
+.slot{background:#EDE3CC;color:#6B5E3E;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600}
+.td{padding:14px 18px;border-top:1px solid #EDE5D2}
+</style>
+</helmet>
+<div style="font-family: Montserrat, sans-serif; color: #282828; background: #FFFDF8; width: 100%;">
+<dc-import name="Header2" hint-size="100%,158px"></dc-import>
+
+<section style="padding: 36px 0 72px;">
+<div class="w" style="display: flex; flex-direction: column; gap: 24px;">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap;"><div><span style="font-family: Caveat, cursive; font-size: 26px; font-weight: 700; color: #A8842F;">namaste,</span><h1 style="margin: 0; font-size: 30px; font-weight: 800; color: #1E3B2C;">[Customer Name]</h1></div><a href="Home2.dc.html" style="font-size: 13px; font-weight: 700; color: #8A3B2B;">Log Out</a></div>
+<nav aria-label="Account sections" style="display: flex; gap: 8px; flex-wrap: wrap;">
+<a class="tab" href="Account2.dc.html" aria-current="page" style="background: #1E3B2C; color: #F3E2A9;">My Orders</a>
+<a class="tab" href="Account2.dc.html" style="box-shadow: inset 0 0 0 1.5px #1E3B2C;">Addresses</a>
+<a class="tab" href="Account2.dc.html" style="box-shadow: inset 0 0 0 1.5px #1E3B2C;">My Reviews</a>
+<a class="tab" href="Account2.dc.html" style="box-shadow: inset 0 0 0 1.5px #1E3B2C;">Profile</a>
+</nav>
+
+<article style="background: #fff; border: 1px solid #EDE5D2; border-radius: 18px; overflow: hidden;">
+<div style="background: #F4EEDF; padding: 16px 22px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center;"><div style="font-size: 13px; font-weight: 600;"><strong style="font-size: 15px;">#GGO[00000]</strong> · Placed [DATE] · ₹[TOTAL]</div><span style="background: #1E3B2C; color: #F3E2A9; font-size: 11px; font-weight: 800; padding: 6px 14px; border-radius: 999px;">IN TRANSIT</span></div>
+<div style="padding: 22px; display: flex; flex-wrap: wrap; gap: 28px;">
+<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px;">
+<div style="display: flex; gap: 12px; align-items: center;"><div data-picture-slot="" class="slot" style="width: 60px; height: 60px; border-radius: 10px;">Photo</div><span style="font-size: 13px; font-weight: 700;">Pure Sandalwood Powder<br><span style="font-weight: 500; color: #5E5A50;">100 g × 1</span></span></div>
+<div style="display: flex; gap: 12px; align-items: center;"><div data-picture-slot="" class="slot" style="width: 60px; height: 60px; border-radius: 10px;">Photo</div><span style="font-size: 13px; font-weight: 700;">Desi A2 Ghee<br><span style="font-weight: 500; color: #5E5A50;">500 ml × 1</span></span></div>
+</div>
+<ol aria-label="Tracking" style="flex: 1 1 340px; list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 2px solid #1E3B2C; display: flex; flex-direction: column; gap: 14px; font-size: 13px;">
+<li><strong style="color: #1E3B2C;">Out for delivery</strong> · expected [DATE]<br><span style="color: #5E5A50;">[COURIER] · AWB [NUMBER]</span></li>
+<li><strong>Shipped</strong> · [DATE, TIME]</li>
+<li><strong>Packed and sealed</strong> · [DATE, TIME]</li>
+<li><strong>Order confirmed</strong> · [DATE, TIME]</li>
+</ol>
+</div>
+<div style="padding: 0 22px 22px; display: flex; gap: 10px; flex-wrap: wrap;">
+<a href="Account2.dc.html" style="min-height: 44px; padding: 0 22px; border-radius: 999px; background: #1E3B2C; color: #F3E2A9; display: flex; align-items: center; font-weight: 800; font-size: 13px; text-decoration: none;">Track Shipment</a>
+<a href="Account2.dc.html" style="min-height: 44px; padding: 0 22px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px #1E3B2C; display: flex; align-items: center; font-weight: 800; font-size: 13px; text-decoration: none;">Download Invoice</a>
+<a href="Bulk2.dc.html" style="min-height: 44px; padding: 0 10px; display: flex; align-items: center; font-weight: 700; font-size: 13px;">Need Help?</a>
+</div>
+</article>
+
+<h2 style="margin: 8px 0 0; font-size: 20px; font-weight: 800; color: #1E3B2C;">Past Orders</h2>
+<div style="overflow-x: auto; background: #fff; border: 1px solid #EDE5D2; border-radius: 16px;">
+<table style="width: 100%; border-collapse: collapse; font-size: 13px; min-width: 560px;">
+<thead><tr style="text-align: left; color: #5E5A50;"><th style="padding: 14px 18px;">Order</th><th style="padding: 14px 18px;">Date</th><th style="padding: 14px 18px;">Total</th><th style="padding: 14px 18px;">Status</th><th style="padding: 14px 18px;"><span style="position: absolute; left: -9999px;">Action</span></th></tr></thead>
+<tbody>
+<tr><td class="td" style="font-weight: 700;">#GGO[00000]</td><td class="td">[DATE]</td><td class="td">₹[TOTAL]</td><td class="td" style="color: #2E6B45; font-weight: 700;">Delivered</td><td class="td" style="text-align: right;"><a href="Product2.dc.html" style="font-weight: 800;">Buy Again</a></td></tr>
+<tr><td class="td" style="font-weight: 700;">#GGO[00000]</td><td class="td">[DATE]</td><td class="td">₹[TOTAL]</td><td class="td" style="color: #2E6B45; font-weight: 700;">Delivered</td><td class="td" style="text-align: right;"><a href="Product2.dc.html" style="font-weight: 800;">Buy Again</a></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<dc-import name="Footer2" hint-size="100%,430px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1420}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

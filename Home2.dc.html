@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Homepage v2</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8}
+a{color:#1E3B2C}
+.w{max-width:1320px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.slot{background:#EDE3CC;color:#6B5E3E;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;text-align:center}
+.hd{margin:0;font-size:clamp(30px,3.4vw,42px);font-weight:800;color:#1E3B2C;text-align:center;line-height:1.15}
+.hand{font-family:Caveat,cursive;font-weight:700;color:#A8842F}
+.pc{background:#fff;border:1px solid #EDE5D2;border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.pt{margin:0;font-size:15px;font-weight:700;color:#282828;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{font-size:11px;color:#5E5A50;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sel{min-height:40px;border:1px solid #D9CDB0;border-radius:8px;background:#fff;font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;padding:0 10px}
+.atc{min-height:44px;border:0;border-radius:999px;background:#1E3B2C;color:#fff;font-family:Montserrat,sans-serif;font-weight:700;font-size:14px;cursor:pointer}
+.off{background:#1E3B2C;color:#F3E2A9;font-size:10px;font-weight:700;padding:3px 8px;border-radius:999px}
+</style>
+</helmet>
+<div style="font-family: Montserrat, sans-serif; color: #282828; background: #FFFDF8; width: 100%;">
+<dc-import name="Header2" hint-size="100%,158px"></dc-import>
+
+<section aria-label="Offers" style="padding: 20px 0 0;">
+<div class="w" style="display: flex; flex-direction: column; gap: 12px; align-items: center;">
+<div style="position: relative; width: 100%;">
+<div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 2.9 / 1; border-radius: 18px; font-size: 14px;">Banner 1920 × 660: festive offer or hero product shot</div>
+<a href="Shop2.dc.html" style="position: absolute; left: 6%; bottom: 14%; min-height: 48px; padding: 0 28px; border-radius: 999px; background: #1E3B2C; color: #F3E2A9; display: flex; align-items: center; font-weight: 700; font-size: 14px; text-decoration: none;">Shop Now</a>
+</div>
+<div style="display: flex; gap: 8px;" aria-hidden="true"><span style="width: 22px; height: 8px; border-radius: 999px; background: #1E3B2C;"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC3A5;"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC3A5;"></span></div>
+</div>
+</section>
+
+<section aria-label="Why trust us" style="background: #F4EEDF; margin-top: 24px;">
+<div class="w" style="display: flex; justify-content: space-around; gap: 20px; flex-wrap: wrap; padding-top: 22px; padding-bottom: 22px; font-size: 13px; font-weight: 700; color: #1E3B2C; text-align: center;">
+<span>Lab Tested Batches</span><span>FSSAI Licensed</span><span>Own Processing Unit</span><span>No Fillers or Colour</span><span>Pan India Delivery</span><span>Cash on Delivery</span>
+</div>
+</section>
+
+<section style="padding: 64px 0 56px;">
+<div class="w" style="display: flex; flex-direction: column; gap: 24px;">
+<div style="text-align: center;"><span class="hand" style="font-size: 28px;">straight from our unit</span><h2 class="hd">Top Picks For You</h2></div>
+<div role="tablist" aria-label="Product collections" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4"><button role="tab" aria-selected="{{ t.on }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button></sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px;">
+<article class="pc"><div style="position: relative;"><div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 12px;">Product photo</div><span style="position: absolute; top: 8px; left: 8px; background: #E8C976; color: #1E3B2C; font-size: 10px; font-weight: 800; padding: 4px 10px; border-radius: 999px;">BEST SELLER</span></div><span style="font-size: 11px; font-weight: 600; color: #5E5A50;"><span style="color: #B8902F;">★★★★★</span> [N] Reviews</span><a href="Product2.dc.html" style="text-decoration: none;"><h3 class="pt">Pure Sandalwood Powder</h3></a><span class="sub">Lab tested | No fillers | Stone ground</span><div style="display: flex; gap: 8px; align-items: center;"><strong style="font-size: 16px;">₹[PRICE]</strong><span style="font-size: 12px; color: #7A7466; text-decoration: line-through;">₹[MRP]</span><span class="off">[X]% OFF</span></div><select class="sel" aria-label="Size"><option>100 g</option><option>50 g</option><option>250 g</option></select><a href="Cart2.dc.html" class="atc" style="display: flex; align-items: center; justify-content: center; text-decoration: none;">Add To Cart</a></article>
+<article class="pc"><div style="position: relative;"><div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 12px;">Product photo</div><span style="position: absolute; top: 8px; left: 8px; background: #1E3B2C; color: #F3E2A9; font-size: 10px; font-weight: 800; padding: 4px 10px; border-radius: 999px;">TRENDING</span></div><span style="font-size: 11px; font-weight: 600; color: #5E5A50;"><span style="color: #B8902F;">★★★★★</span> [N] Reviews</span><a href="Product2.dc.html" style="text-decoration: none;"><h3 class="pt">Desi A2 Ghee, Bilona Method</h3></a><span class="sub">A2 cow milk | Bilona churned | No preservatives</span><div style="display: flex; gap: 8px; align-items: center;"><strong style="font-size: 16px;">₹899</strong><span style="font-size: 12px; color: #7A7466; text-decoration: line-through;">₹1,370</span><span class="off">34% OFF</span></div><select class="sel" aria-label="Size"><option>500 ml</option><option>1 L</option></select><a href="Cart2.dc.html" class="atc" style="display: flex; align-items: center; justify-content: center; text-decoration: none;">Add To Cart</a></article>
+<article class="pc"><div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 12px;">Product photo</div><span style="font-size: 11px; font-weight: 600; color: #5E5A50;"><span style="color: #B8902F;">★★★★★</span> [N] Reviews</span><a href="Product2.dc.html" style="text-decoration: none;"><h3 class="pt">Sandalwood Chips</h3></a><span class="sub">For puja and havan | Natural aroma</span><div style="display: flex; gap: 8px; align-items: center;"><strong style="font-size: 16px;">₹[PRICE]</strong></div><select class="sel" aria-label="Size"><option>[WEIGHT]</option></select><a href="Cart2.dc.html" class="atc" style="display: flex; align-items: center; justify-content: center; text-decoration: none;">Add To Cart</a></article>
+<article class="pc"><div style="position: relative;"><div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 1 / 1; border-radius: 12px;">Product photo</div><span style="position: absolute; top: 8px; left: 8px; background: #E8C976; color: #1E3B2C; font-size: 10px; font-weight: 800; padding: 4px 10px; border-radius: 999px;">NEW LAUNCH</span></div><span style="font-size: 11px; font-weight: 600; color: #5E5A50;"><span style="color: #B8902F;">★★★★★</span> [N] Reviews</span><a href="Product2.dc.html" style="text-decoration: none;"><h3 class="pt">Sandalwood Gift Box</h3></a><span class="sub">Powder, chips and diya | Festive pack</span><div style="display: flex; gap: 8px; align-items: center;"><strong style="font-size: 16px;">₹[PRICE]</strong></div><select class="sel" aria-label="Size"><option>Gift box</option></select><a href="Cart2.dc.html" class="atc" style="display: flex; align-items: center; justify-content: center; text-decoration: none;">Add To Cart</a></article>
+</div>
+<a href="Shop2.dc.html" style="align-self: flex-end; font-weight: 700; font-size: 14px; text-decoration: none;">View all Top Picks ›</a>
+</div>
+</section>
+
+<section style="background: #DCE5D5; border-radius: 48px 48px 0 0; padding: 56px 0 64px;">
+<div class="w" style="display: flex; flex-direction: column; gap: 32px;">
+<div style="text-align: center;"><span class="hand" style="font-size: 28px; color: #1E3B2C;">what do you need it for?</span><h2 class="hd">Shop By Need</h2></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; text-align: center;">
+<a href="Shop2.dc.html" style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-decoration: none; font-weight: 700; font-size: 15px;"><div data-picture-slot="" class="slot" style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid #FFFDF8;">Photo</div>Skin Care</a>
+<a href="Shop2.dc.html" style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-decoration: none; font-weight: 700; font-size: 15px;"><div data-picture-slot="" class="slot" style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid #FFFDF8;">Photo</div>Puja and Rituals</a>
+<a href="Shop2.dc.html" style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-decoration: none; font-weight: 700; font-size: 15px;"><div data-picture-slot="" class="slot" style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid #FFFDF8;">Photo</div>Everyday Cooking</a>
+<a href="Shop2.dc.html" style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-decoration: none; font-weight: 700; font-size: 15px;"><div data-picture-slot="" class="slot" style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid #FFFDF8;">Photo</div>Hair Care</a>
+<a href="Shop2.dc.html" style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-decoration: none; font-weight: 700; font-size: 15px;"><div data-picture-slot="" class="slot" style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid #FFFDF8;">Photo</div>Gifting</a>
+<a href="Bulk2.dc.html" style="display: flex; flex-direction: column; gap: 12px; align-items: center; text-decoration: none; font-weight: 700; font-size: 15px;"><div data-picture-slot="" class="slot" style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid #FFFDF8;">Photo</div>Bulk and Wholesale</a>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 0;">
+<div class="w" style="display: flex; flex-direction: column; gap: 36px;">
+<div style="text-align: center;"><span class="hand" style="font-size: 28px;">every step, on camera</span><h2 class="hd">From Log To Your Home</h2></div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; text-align: center;">
+<li style="display: flex; flex-direction: column; align-items: center; gap: 12px;"><div data-picture-slot="" class="slot" style="width: 170px; height: 170px; border-radius: 50%;">Sourcing</div><span style="font-weight: 800; font-size: 13px; color: #A8842F;">STEP 1</span><strong style="font-size: 17px; color: #1E3B2C;">Responsibly Sourced</strong><span style="font-size: 13px; color: #5E5A50; max-width: 230px;">Licensed sandalwood and milk from trusted farms.</span></li>
+<li style="display: flex; flex-direction: column; align-items: center; gap: 12px;"><div data-picture-slot="" class="slot" style="width: 170px; height: 170px; border-radius: 50%;">Processing</div><span style="font-weight: 800; font-size: 13px; color: #A8842F;">STEP 2</span><strong style="font-size: 17px; color: #1E3B2C;">Processed In House</strong><span style="font-size: 13px; color: #5E5A50; max-width: 230px;">Cleaned, cut and ground in our own unit.</span></li>
+<li style="display: flex; flex-direction: column; align-items: center; gap: 12px;"><div data-picture-slot="" class="slot" style="width: 170px; height: 170px; border-radius: 50%;">Lab test</div><span style="font-weight: 800; font-size: 13px; color: #A8842F;">STEP 3</span><strong style="font-size: 17px; color: #1E3B2C;">Lab Tested</strong><span style="font-size: 13px; color: #5E5A50; max-width: 230px;">Every batch tested before it is packed.</span></li>
+<li style="display: flex; flex-direction: column; align-items: center; gap: 12px;"><div data-picture-slot="" class="slot" style="width: 170px; height: 170px; border-radius: 50%;">Packing</div><span style="font-weight: 800; font-size: 13px; color: #A8842F;">STEP 4</span><strong style="font-size: 17px; color: #1E3B2C;">Sealed and Shipped</strong><span style="font-size: 13px; color: #5E5A50; max-width: 230px;">Batch numbered, so you can check the report.</span></li>
+</ol>
+</div>
+</section>
+
+<section style="padding: 0 0 72px;">
+<div class="w" style="display: flex; flex-direction: column; gap: 36px;">
+<div style="text-align: center;"><span class="hand" style="font-size: 28px;">real buyers, real words</span><h2 class="hd">Families Who Trust Us</h2></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; padding-top: 30px;">
+<figure style="margin: 0; background: #F3E2A9; border-radius: 20px; padding: 48px 24px 24px; position: relative; display: flex; flex-direction: column; gap: 12px;"><div data-picture-slot="" class="slot" style="position: absolute; top: -32px; left: 24px; width: 64px; height: 64px; border-radius: 50%; border: 4px solid #FFFDF8; font-size: 10px;">Photo</div><span aria-label="5 stars" role="img" style="color: #1E3B2C; letter-spacing: 2px;">★★★★★</span><blockquote style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 500;">[Real customer review]</blockquote><figcaption style="font-size: 13px; font-weight: 800; color: #1E3B2C;">[NAME] · <span style="font-weight: 500;">[City]</span></figcaption></figure>
+<figure style="margin: 0; background: #DCE5D5; border-radius: 20px; padding: 48px 24px 24px; position: relative; display: flex; flex-direction: column; gap: 12px;"><div data-picture-slot="" class="slot" style="position: absolute; top: -32px; left: 24px; width: 64px; height: 64px; border-radius: 50%; border: 4px solid #FFFDF8; font-size: 10px;">Photo</div><span aria-label="5 stars" role="img" style="color: #1E3B2C; letter-spacing: 2px;">★★★★★</span><blockquote style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 500;">[Real customer review]</blockquote><figcaption style="font-size: 13px; font-weight: 800; color: #1E3B2C;">[NAME] · <span style="font-weight: 500;">[City]</span></figcaption></figure>
+<figure style="margin: 0; background: #F3E2A9; border-radius: 20px; padding: 48px 24px 24px; position: relative; display: flex; flex-direction: column; gap: 12px;"><div data-picture-slot="" class="slot" style="position: absolute; top: -32px; left: 24px; width: 64px; height: 64px; border-radius: 50%; border: 4px solid #FFFDF8; font-size: 10px;">Photo</div><span aria-label="5 stars" role="img" style="color: #1E3B2C; letter-spacing: 2px;">★★★★★</span><blockquote style="margin: 0; font-size: 15px; line-height: 1.6; font-weight: 500;">[Real customer review]</blockquote><figcaption style="font-size: 13px; font-weight: 800; color: #1E3B2C;">[NAME] · <span style="font-weight: 500;">[City]</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section style="padding: 0 0 72px;">
+<div class="w" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+<a href="Lab2.dc.html" style="position: relative; display: block; text-decoration: none;"><div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 18px;">Lab photo</div><span style="position: absolute; left: 16px; bottom: 16px; background: #FFFDF8; color: #1E3B2C; font-weight: 800; font-size: 15px; padding: 12px 18px; border-radius: 12px;">Check Lab Reports ›</span></a>
+<a href="Home2.dc.html" style="position: relative; display: block; text-decoration: none;"><div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 18px;">Unit photo</div><span style="position: absolute; left: 16px; bottom: 16px; background: #FFFDF8; color: #1E3B2C; font-weight: 800; font-size: 15px; padding: 12px 18px; border-radius: 12px;">Inside Our Unit ›</span></a>
+<a href="Bulk2.dc.html" style="position: relative; display: block; text-decoration: none;"><div data-picture-slot="" class="slot" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 18px;">Bulk photo</div><span style="position: absolute; left: 16px; bottom: 16px; background: #FFFDF8; color: #1E3B2C; font-weight: 800; font-size: 15px; padding: 12px 18px; border-radius: 12px;">Bulk and Wholesale ›</span></a>
+</div>
+</section>
+
+<section style="background: #F4EEDF; padding: 72px 0;">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start;">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 16px;">
+<span class="hand" style="font-size: 28px;">no shortcuts</span>
+<h2 class="hd" style="text-align: left;">What Makes Green Gold Different?</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #4A463D;"><strong>Most sandalwood sold online is mixed with cheaper wood dust or fragrance.</strong> We control every step from raw wood to sealed pack, and publish the lab report for every batch.</p>
+</div>
+<div style="flex: 1 1 480px; overflow-x: auto; background: #fff; border-radius: 18px; border: 1px solid #EDE5D2;">
+<table style="width: 100%; border-collapse: collapse; font-size: 14px; min-width: 420px;">
+<thead><tr><th style="text-align: left; padding: 16px 20px;"><span style="position: absolute; left: -9999px;">Feature</span></th><th style="padding: 16px 20px; background: #1E3B2C; color: #F3E2A9; font-weight: 800;">Green Gold</th><th style="padding: 16px 20px; color: #5E5A50; font-weight: 700;">Typical Market</th></tr></thead>
+<tbody style="text-align: center;">
+<tr style="border-top: 1px solid #EDE5D2;"><td style="text-align: left; padding: 14px 20px; font-weight: 600;">Batch lab report</td><td style="padding: 14px 20px; background: #F1F5EE; color: #1E3B2C; font-weight: 800;">✓ Yes</td><td style="padding: 14px 20px; color: #8A3B2B; font-weight: 700;">✕ Rarely</td></tr>
+<tr style="border-top: 1px solid #EDE5D2;"><td style="text-align: left; padding: 14px 20px; font-weight: 600;">Processed by the seller</td><td style="padding: 14px 20px; background: #F1F5EE; color: #1E3B2C; font-weight: 800;">✓ Yes</td><td style="padding: 14px 20px; color: #8A3B2B; font-weight: 700;">✕ Resold</td></tr>
+<tr style="border-top: 1px solid #EDE5D2;"><td style="text-align: left; padding: 14px 20px; font-weight: 600;">Fillers or added fragrance</td><td style="padding: 14px 20px; background: #F1F5EE; color: #1E3B2C; font-weight: 800;">✓ None</td><td style="padding: 14px 20px; color: #8A3B2B; font-weight: 700;">✕ Often</td></tr>
+<tr style="border-top: 1px solid #EDE5D2;"><td style="text-align: left; padding: 14px 20px; font-weight: 600;">Process shown on video</td><td style="padding: 14px 20px; background: #F1F5EE; color: #1E3B2C; font-weight: 800;">✓ Yes</td><td style="padding: 14px 20px; color: #8A3B2B; font-weight: 700;">✕ No</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 0;">
+<div class="w" style="max-width: 880px; display: flex; flex-direction: column; gap: 24px;">
+<h2 class="hd">Your Questions, Answered Honestly</h2>
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="4">
+<div style="border-bottom: 1px solid #E4DAC2;"><button onClick="{{ f.pick }}" aria-expanded="{{ f.open }}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 60px; background: transparent; border: 0; font-family: Montserrat, sans-serif; font-size: 16px; font-weight: 700; color: #1E3B2C; text-align: left; cursor: pointer;">{{ f.q }}<span aria-hidden="true" style="font-size: 22px;">{{ f.icon }}</span></button><sc-if value="{{ f.open }}"><p style="margin: 0 0 18px; font-size: 14px; line-height: 1.7; color: #4A463D;">{{ f.a }}</p></sc-if></div>
+</sc-for>
+</div>
+</section>
+
+<dc-import name="Footer2" hint-size="100%,430px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4900}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { tab: 'Best Sellers', faq: 0 }; }
+renderVals() {
+const tabs = ['Best Sellers', 'Sandalwood', 'Ghee', 'Gift Boxes'].map((label) => {
+const on = this.state.tab === label;
+return { label, on, pick: () => this.setState({ tab: label }),
+style: 'min-height: 42px; padding: 0 22px; border-radius: 999px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 13px; cursor: pointer; border: 1.5px solid #1E3B2C; ' + (on ? 'background: #1E3B2C; color: #F3E2A9;' : 'background: transparent; color: #1E3B2C;') };
+});
+const list = [
+['How do I know your sandalwood is pure?', 'Every pack has a batch number. Enter it on our Lab Reports page to see the test report for that exact batch.'],
+['Do you offer cash on delivery?', 'Yes. COD orders are confirmed with a one time code sent to your phone.'],
+['How long does delivery take?', 'Most orders reach metro cities in [X] days and other locations in [Y] days. You get tracking updates on WhatsApp.'],
+['Can I buy in bulk?', 'Yes. We supply temples, salons, spas and ayurvedic brands. Send us a bulk enquiry for a quote.']
+];
+const faqs = list.map(([q, a], i) => ({ q, a, open: this.state.faq === i, icon: this.state.faq === i ? '−' : '+', pick: () => this.setState({ faq: this.state.faq === i ? -1 : i }) }));
+return { tabs, faqs };
+}
+}
+</script>
+</body>
+</html>

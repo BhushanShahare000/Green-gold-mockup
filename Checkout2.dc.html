@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Checkout v2</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF8}
+a{color:#1E3B2C}
+.w{max-width:1180px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.st{margin:0;font-size:18px;font-weight:800;color:#1E3B2C}
+.f{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:700;color:#4A463D}
+.in{min-height:48px;border-radius:10px;border:1.5px solid #D9CDB0;background:#fff;padding:0 14px;font-size:14px;font-family:Montserrat,sans-serif;font-weight:500}
+.slot{background:#EDE3CC;color:#6B5E3E;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600}
+.row{display:flex;justify-content:space-between;font-size:14px;font-weight:600}
+</style>
+</helmet>
+<div style="font-family: Montserrat, sans-serif; color: #282828; background: #FFFDF8; width: 100%;">
+<header style="border-bottom: 1px solid #EDE5D2; background: #FFFDF8;"><div class="w" style="display: flex; justify-content: space-between; align-items: center; padding-top: 18px; padding-bottom: 18px; gap: 16px; flex-wrap: wrap;">
+<a href="Home2.dc.html" style="display: flex; flex-direction: column; text-decoration: none; line-height: 1;"><span style="font-weight: 800; font-size: 22px; letter-spacing: 0.04em; color: #1E3B2C;">GREEN GOLD</span><span style="font-weight: 600; font-size: 9px; letter-spacing: 0.5em; color: #A8842F; margin-top: 4px;">ORGANICS</span></a>
+<ol aria-label="Checkout steps" style="list-style: none; margin: 0; padding: 0; display: flex; gap: 10px; font-size: 12px; font-weight: 700; color: #7A7466;"><li><a href="Cart2.dc.html">Cart</a></li><li aria-hidden="true">›</li><li style="color: #1E3B2C;">Details and Payment</li><li aria-hidden="true">›</li><li>Done</li></ol>
+</div></header>
+
+<section style="padding: 32px 0 72px;">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start;">
+<form style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 18px;">
+<div style="background: #fff; border: 1px solid #EDE5D2; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 14px;">
+<h2 class="st">Contact</h2>
+<div style="display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap;"><label class="f" style="flex: 1 1 240px;">Mobile Number<input class="in" value="+91 98XXX XXXXX"></label><span style="min-height: 48px; display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: #2E6B45;">✓ Verified with OTP</span></div>
+<label class="f">Email (optional)<input class="in" placeholder="you@example.com"></label>
+<label style="display: flex; gap: 8px; align-items: center; font-size: 13px; font-weight: 600;"><input type="checkbox" checked=""> Send order updates and offers on WhatsApp</label>
+</div>
+<div style="background: #fff; border: 1px solid #EDE5D2; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 14px;">
+<h2 class="st">Delivery Address</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;">
+<label class="f">First Name<input class="in"></label><label class="f">Last Name<input class="in"></label>
+<label class="f" style="grid-column: 1 / -1;">Address<input class="in" placeholder="House no, building, street"></label>
+<label class="f">Pincode<input class="in" inputmode="numeric"></label><label class="f">City<input class="in"></label>
+<label class="f">State<select class="in"><option>Maharashtra</option><option>Karnataka</option><option>Delhi</option></select></label>
+</div>
+</div>
+<div style="background: #fff; border: 1px solid #EDE5D2; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 14px;">
+<h2 class="st">Payment</h2>
+<span style="font-size: 12px; color: #5E5A50; font-weight: 600;">All transactions are secure and encrypted.</span>
+<div role="radiogroup" aria-label="Payment method" style="border: 1.5px solid #D9CDB0; border-radius: 12px; overflow: hidden;">
+<sc-for list="{{ methods }}" as="m" hint-placeholder-count="4"><button type="button" role="radio" aria-checked="{{ m.on }}" onClick="{{ m.pick }}" style="{{ m.style }}"><span style="{{ m.dot }}"></span><span style="flex: 1; text-align: left; font-weight: 700; font-size: 14px;">{{ m.label }}</span><span style="font-size: 12px; color: #5E5A50; font-weight: 600;">{{ m.sub }}</span></button></sc-for>
+</div>
+<sc-if value="{{ isCod }}"><span style="font-size: 12px; font-weight: 600; background: #F4EEDF; border-radius: 10px; padding: 10px 14px; color: #5A4718;">A one time code will confirm your COD order. COD fee: ₹[FEE].</span></sc-if>
+</div>
+<a href="Order2.dc.html" style="min-height: 56px; border-radius: 999px; background: #1E3B2C; color: #F3E2A9; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; text-decoration: none;">{{ cta }}</a>
+</form>
+
+<aside aria-label="Order summary" style="flex: 1 1 320px; max-width: 400px; background: #F4EEDF; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 14px; box-sizing: border-box;">
+<div style="display: flex; gap: 12px; align-items: center;"><div style="position: relative;"><div data-picture-slot="" class="slot" style="width: 60px; height: 60px; border-radius: 10px;">Photo</div><span style="position: absolute; top: -6px; right: -6px; width: 20px; height: 20px; border-radius: 50%; background: #1E3B2C; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">1</span></div><span style="flex: 1; font-size: 13px; font-weight: 700;">Pure Sandalwood Powder<br><span style="font-weight: 500; color: #5E5A50;">100 g</span></span><strong style="font-size: 14px;">₹[PRICE]</strong></div>
+<div style="display: flex; gap: 12px; align-items: center;"><div style="position: relative;"><div data-picture-slot="" class="slot" style="width: 60px; height: 60px; border-radius: 10px;">Photo</div><span style="position: absolute; top: -6px; right: -6px; width: 20px; height: 20px; border-radius: 50%; background: #1E3B2C; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">1</span></div><span style="flex: 1; font-size: 13px; font-weight: 700;">Desi A2 Ghee<br><span style="font-weight: 500; color: #5E5A50;">500 ml</span></span><strong style="font-size: 14px;">₹899</strong></div>
+<div class="row" style="border-top: 1px solid #E0D5BC; padding-top: 14px;"><span>Subtotal</span><span>₹[SUBTOTAL]</span></div>
+<div class="row"><span>Shipping</span><span>FREE</span></div>
+<div class="row" style="border-top: 1px solid #E0D5BC; padding-top: 14px; font-size: 18px; font-weight: 800;"><span>Total</span><span>₹[TOTAL]</span></div>
+<span style="font-size: 11px; color: #5E5A50; font-weight: 600;">Inclusive of all taxes. Payments secured by Razorpay.</span>
+</aside>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1200}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { pay: 'upi' }; }
+renderVals() {
+const list = [{ id: 'upi', label: 'UPI', sub: 'GPay, PhonePe, Paytm' }, { id: 'card', label: 'Credit / Debit Card', sub: 'Visa, Mastercard, RuPay' }, { id: 'nb', label: 'Netbanking', sub: 'All major banks' }, { id: 'cod', label: 'Cash on Delivery', sub: 'Pay on arrival' }];
+const methods = list.map((m, i) => {
+const on = this.state.pay === m.id;
+return { ...m, on, pick: () => this.setState({ pay: m.id }),
+style: 'display: flex; gap: 12px; align-items: center; width: 100%; min-height: 58px; padding: 0 18px; border: 0; font-family: Montserrat, sans-serif; color: #282828; cursor: pointer; ' + (i ? 'border-top: 1px solid #EDE5D2; ' : '') + (on ? 'background: #F1F5EE;' : 'background: #fff;'),
+dot: 'width: 18px; height: 18px; border-radius: 50%; box-sizing: border-box; flex-shrink: 0; ' + (on ? 'border: 6px solid #1E3B2C;' : 'border: 2px solid #9A8F72;') };
+});
+const cod = this.state.pay === 'cod';
+return { methods, isCod: cod, cta: cod ? 'Place COD Order' : 'Pay ₹[TOTAL] Now' };
+}
+}
+</script>
+</body>
+</html>
